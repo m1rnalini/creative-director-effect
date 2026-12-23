@@ -1,0 +1,7 @@
+company,brand,fiscal_year,revenue,revenue_currency,operating_profit,operating_profit_currency,operating_margin,reporting_scope,source_url,notes
+Kering,Gucci,2024,7650,EUR,1605,EUR,21.0,Brand-level operating segment,https://www.kering.com/api/download-file/?path=Kering_2024_Financial_Document_885917e81b.pdf,Recurring operating income; figures in EUR millions.
+Kering,Gucci,2025,5992,EUR,966,EUR,16.1,Brand-level operating segment,https://www.kering.com/api/download-file/?path=Kering_2025_Results_Press_Release_bd7165a4ea.pdf,Recurring operating income; figures in EUR millions.
+Kering,Saint Laurent,2024,2881,EUR,593,EUR,20.6,Brand-level operating segment,https://www.kering.com/api/download-file/?path=Kering_2024_Financial_Document_885917e81b.pdf,Recurring operating income; figures in EUR millions.
+Kering,Saint Laurent,2025,2643,EUR,529,EUR,20.0,Brand-level operating segment,https://www.kering.com/api/download-file/?path=Kering_2025_Results_Press_Release_bd7165a4ea.pdf,Recurring operating income; figures in EUR millions.
+Kering,Bottega Veneta,2024,1713,EUR,255,EUR,14.9,Brand-level operating segment,https://www.kering.com/api/download-file/?path=Kering_2024_Financial_Document_885917e81b.pdf,Recurring operating income; figures in EUR millions.
+Kering,Bottega Veneta,2025,1706,EUR,267,EUR,15.6,Brand-level operating segment,https://www.kering.com/api/download-file/?path=Kering_2025_Results_Press_Release_bd7165a4ea.pdf,Recurring operating income; figures in EUR millions.
