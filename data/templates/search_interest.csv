@@ -1,1 +1,865 @@
 date,brand,query,geo,category,search_type,trends_index,source_file,retrieved_at
+2015-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,19,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,20,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,19,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,19,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,22,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,14,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,21,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2016-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,22,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,19,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,20,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2017-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,23,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,17,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,16,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,15,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,21,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2018-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,25,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,20,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,21,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,21,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,18,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,19,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,23,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,25,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,25,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,29,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,27,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,30,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2019-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,33,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,31,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,33,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,24,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,19,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,23,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,28,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,34,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,32,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,39,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,36,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,37,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2020-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,39,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,36,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,35,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,36,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,38,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,39,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,40,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,45,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,56,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,62,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2021-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,56,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,52,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,49,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,45,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,46,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,47,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,40,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,44,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,40,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,40,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2022-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,42,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,43,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,39,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,39,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,39,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,41,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,47,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,42,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,43,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2023-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,48,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,45,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,47,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,48,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,47,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,48,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,47,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,44,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,48,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,50,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,49,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,52,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2024-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,58,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,49,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,50,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,51,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,51,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,54,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,48,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,50,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,63,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,59,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,57,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,61,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2025-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,58,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-01-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,53,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-02-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,71,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-03-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,72,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-04-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,100,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-05-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,91,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-06-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,68,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-07-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,63,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-08-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,68,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-09-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,79,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-10-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,57,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-11-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,52,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2026-12-01,Bottega Veneta,Bottega Veneta,Worldwide,All categories,Web Search,51,bottega_veneta.csv,2026-12-14T13:22:54.627143+00:00
+2015-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,66,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,63,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,58,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,53,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,51,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,47,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,50,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,60,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,63,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,76,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,92,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,67,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,57,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,51,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,52,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,52,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,53,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,49,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,44,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,75,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2016-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,87,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,62,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,48,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,48,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,51,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,50,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,47,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,50,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,58,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,63,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,81,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2017-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,91,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,64,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,58,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,50,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,50,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,49,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,52,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,49,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,57,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,61,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,78,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2018-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,87,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,61,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,60,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,50,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,53,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,53,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,51,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,56,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,63,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,61,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,80,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2019-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,90,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,62,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,40,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,38,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,46,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,52,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,61,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,69,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2020-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,82,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,60,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,51,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,52,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,52,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,56,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,60,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,76,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2021-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,86,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,61,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,58,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,63,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,60,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,58,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,53,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,61,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,61,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,70,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2022-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,80,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,58,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,57,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,53,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,52,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,54,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,57,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,57,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,71,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2023-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,79,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,57,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,53,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,55,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,60,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,66,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,82,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2024-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,100,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,67,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,62,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,59,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,56,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,63,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,66,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,72,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,76,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,91,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2025-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,95,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-01-01,Burberry,Burberry,Worldwide,All categories,Web Search,67,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-02-01,Burberry,Burberry,Worldwide,All categories,Web Search,67,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-03-01,Burberry,Burberry,Worldwide,All categories,Web Search,80,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-04-01,Burberry,Burberry,Worldwide,All categories,Web Search,93,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-05-01,Burberry,Burberry,Worldwide,All categories,Web Search,88,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-06-01,Burberry,Burberry,Worldwide,All categories,Web Search,72,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-07-01,Burberry,Burberry,Worldwide,All categories,Web Search,72,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-08-01,Burberry,Burberry,Worldwide,All categories,Web Search,77,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-09-01,Burberry,Burberry,Worldwide,All categories,Web Search,74,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-10-01,Burberry,Burberry,Worldwide,All categories,Web Search,68,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-11-01,Burberry,Burberry,Worldwide,All categories,Web Search,83,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2026-12-01,Burberry,Burberry,Worldwide,All categories,Web Search,88,burberry.csv,2026-12-14T13:22:54.627143+00:00
+2015-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,71,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,67,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,67,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,66,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,68,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,80,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,68,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2016-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,76,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,57,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,56,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,68,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2017-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,80,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,57,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,67,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2018-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,75,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,68,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,69,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,72,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2019-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,87,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,53,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,66,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,66,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,72,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2020-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,81,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,70,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,76,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2021-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,95,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,79,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,70,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,77,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,66,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2022-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,75,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,57,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,60,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,67,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2023-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,79,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,66,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,58,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,57,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,56,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,77,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2024-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,84,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,62,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,61,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,63,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,65,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,59,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,66,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,64,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,70,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,78,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2025-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,100,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-01-01,Chanel,Chanel,Worldwide,All categories,Web Search,77,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-02-01,Chanel,Chanel,Worldwide,All categories,Web Search,74,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-03-01,Chanel,Chanel,Worldwide,All categories,Web Search,78,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-04-01,Chanel,Chanel,Worldwide,All categories,Web Search,88,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-05-01,Chanel,Chanel,Worldwide,All categories,Web Search,88,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-06-01,Chanel,Chanel,Worldwide,All categories,Web Search,81,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-07-01,Chanel,Chanel,Worldwide,All categories,Web Search,74,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-08-01,Chanel,Chanel,Worldwide,All categories,Web Search,81,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-09-01,Chanel,Chanel,Worldwide,All categories,Web Search,86,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-10-01,Chanel,Chanel,Worldwide,All categories,Web Search,74,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-11-01,Chanel,Chanel,Worldwide,All categories,Web Search,80,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2026-12-01,Chanel,Chanel,Worldwide,All categories,Web Search,83,chanel.csv,2026-12-14T13:22:54.627143+00:00
+2015-01-01,Dior,Dior,Worldwide,All categories,Web Search,20,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-02-01,Dior,Dior,Worldwide,All categories,Web Search,21,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-03-01,Dior,Dior,Worldwide,All categories,Web Search,22,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-04-01,Dior,Dior,Worldwide,All categories,Web Search,21,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-05-01,Dior,Dior,Worldwide,All categories,Web Search,24,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-06-01,Dior,Dior,Worldwide,All categories,Web Search,21,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-07-01,Dior,Dior,Worldwide,All categories,Web Search,21,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-08-01,Dior,Dior,Worldwide,All categories,Web Search,21,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-09-01,Dior,Dior,Worldwide,All categories,Web Search,22,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-10-01,Dior,Dior,Worldwide,All categories,Web Search,22,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-11-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-12-01,Dior,Dior,Worldwide,All categories,Web Search,30,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-01-01,Dior,Dior,Worldwide,All categories,Web Search,22,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-02-01,Dior,Dior,Worldwide,All categories,Web Search,24,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-03-01,Dior,Dior,Worldwide,All categories,Web Search,24,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-04-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-05-01,Dior,Dior,Worldwide,All categories,Web Search,24,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-06-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-07-01,Dior,Dior,Worldwide,All categories,Web Search,22,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-08-01,Dior,Dior,Worldwide,All categories,Web Search,20,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-09-01,Dior,Dior,Worldwide,All categories,Web Search,24,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-10-01,Dior,Dior,Worldwide,All categories,Web Search,22,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-11-01,Dior,Dior,Worldwide,All categories,Web Search,24,dior.csv,2026-12-14T13:22:54.627143+00:00
+2016-12-01,Dior,Dior,Worldwide,All categories,Web Search,31,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-01-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-02-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-03-01,Dior,Dior,Worldwide,All categories,Web Search,24,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-04-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-05-01,Dior,Dior,Worldwide,All categories,Web Search,25,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-06-01,Dior,Dior,Worldwide,All categories,Web Search,22,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-07-01,Dior,Dior,Worldwide,All categories,Web Search,25,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-08-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-09-01,Dior,Dior,Worldwide,All categories,Web Search,29,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-10-01,Dior,Dior,Worldwide,All categories,Web Search,28,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-11-01,Dior,Dior,Worldwide,All categories,Web Search,30,dior.csv,2026-12-14T13:22:54.627143+00:00
+2017-12-01,Dior,Dior,Worldwide,All categories,Web Search,35,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-01-01,Dior,Dior,Worldwide,All categories,Web Search,26,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-02-01,Dior,Dior,Worldwide,All categories,Web Search,27,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-03-01,Dior,Dior,Worldwide,All categories,Web Search,25,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-04-01,Dior,Dior,Worldwide,All categories,Web Search,23,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-05-01,Dior,Dior,Worldwide,All categories,Web Search,25,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-06-01,Dior,Dior,Worldwide,All categories,Web Search,26,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-07-01,Dior,Dior,Worldwide,All categories,Web Search,26,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-08-01,Dior,Dior,Worldwide,All categories,Web Search,25,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-09-01,Dior,Dior,Worldwide,All categories,Web Search,30,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-10-01,Dior,Dior,Worldwide,All categories,Web Search,27,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-11-01,Dior,Dior,Worldwide,All categories,Web Search,33,dior.csv,2026-12-14T13:22:54.627143+00:00
+2018-12-01,Dior,Dior,Worldwide,All categories,Web Search,40,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-01-01,Dior,Dior,Worldwide,All categories,Web Search,30,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-02-01,Dior,Dior,Worldwide,All categories,Web Search,31,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-03-01,Dior,Dior,Worldwide,All categories,Web Search,32,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-04-01,Dior,Dior,Worldwide,All categories,Web Search,30,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-05-01,Dior,Dior,Worldwide,All categories,Web Search,33,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-06-01,Dior,Dior,Worldwide,All categories,Web Search,34,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-07-01,Dior,Dior,Worldwide,All categories,Web Search,33,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-08-01,Dior,Dior,Worldwide,All categories,Web Search,36,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-09-01,Dior,Dior,Worldwide,All categories,Web Search,36,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-10-01,Dior,Dior,Worldwide,All categories,Web Search,36,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-11-01,Dior,Dior,Worldwide,All categories,Web Search,42,dior.csv,2026-12-14T13:22:54.627143+00:00
+2019-12-01,Dior,Dior,Worldwide,All categories,Web Search,55,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-01-01,Dior,Dior,Worldwide,All categories,Web Search,43,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-02-01,Dior,Dior,Worldwide,All categories,Web Search,44,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-03-01,Dior,Dior,Worldwide,All categories,Web Search,36,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-04-01,Dior,Dior,Worldwide,All categories,Web Search,34,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-05-01,Dior,Dior,Worldwide,All categories,Web Search,40,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-06-01,Dior,Dior,Worldwide,All categories,Web Search,47,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-07-01,Dior,Dior,Worldwide,All categories,Web Search,59,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-08-01,Dior,Dior,Worldwide,All categories,Web Search,54,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-09-01,Dior,Dior,Worldwide,All categories,Web Search,53,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-10-01,Dior,Dior,Worldwide,All categories,Web Search,52,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-11-01,Dior,Dior,Worldwide,All categories,Web Search,61,dior.csv,2026-12-14T13:22:54.627143+00:00
+2020-12-01,Dior,Dior,Worldwide,All categories,Web Search,75,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-01-01,Dior,Dior,Worldwide,All categories,Web Search,58,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-02-01,Dior,Dior,Worldwide,All categories,Web Search,56,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-03-01,Dior,Dior,Worldwide,All categories,Web Search,53,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-04-01,Dior,Dior,Worldwide,All categories,Web Search,51,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-05-01,Dior,Dior,Worldwide,All categories,Web Search,56,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-06-01,Dior,Dior,Worldwide,All categories,Web Search,55,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-07-01,Dior,Dior,Worldwide,All categories,Web Search,57,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-08-01,Dior,Dior,Worldwide,All categories,Web Search,57,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-09-01,Dior,Dior,Worldwide,All categories,Web Search,61,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-10-01,Dior,Dior,Worldwide,All categories,Web Search,62,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-11-01,Dior,Dior,Worldwide,All categories,Web Search,72,dior.csv,2026-12-14T13:22:54.627143+00:00
+2021-12-01,Dior,Dior,Worldwide,All categories,Web Search,98,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-01-01,Dior,Dior,Worldwide,All categories,Web Search,79,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-02-01,Dior,Dior,Worldwide,All categories,Web Search,70,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-03-01,Dior,Dior,Worldwide,All categories,Web Search,64,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-04-01,Dior,Dior,Worldwide,All categories,Web Search,67,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-05-01,Dior,Dior,Worldwide,All categories,Web Search,70,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-06-01,Dior,Dior,Worldwide,All categories,Web Search,68,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-07-01,Dior,Dior,Worldwide,All categories,Web Search,68,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-08-01,Dior,Dior,Worldwide,All categories,Web Search,68,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-09-01,Dior,Dior,Worldwide,All categories,Web Search,67,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-10-01,Dior,Dior,Worldwide,All categories,Web Search,65,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-11-01,Dior,Dior,Worldwide,All categories,Web Search,75,dior.csv,2026-12-14T13:22:54.627143+00:00
+2022-12-01,Dior,Dior,Worldwide,All categories,Web Search,93,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-01-01,Dior,Dior,Worldwide,All categories,Web Search,74,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-02-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-03-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-04-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-05-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-06-01,Dior,Dior,Worldwide,All categories,Web Search,69,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-07-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-08-01,Dior,Dior,Worldwide,All categories,Web Search,63,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-09-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-10-01,Dior,Dior,Worldwide,All categories,Web Search,64,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-11-01,Dior,Dior,Worldwide,All categories,Web Search,83,dior.csv,2026-12-14T13:22:54.627143+00:00
+2023-12-01,Dior,Dior,Worldwide,All categories,Web Search,97,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-01-01,Dior,Dior,Worldwide,All categories,Web Search,75,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-02-01,Dior,Dior,Worldwide,All categories,Web Search,71,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-03-01,Dior,Dior,Worldwide,All categories,Web Search,72,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-04-01,Dior,Dior,Worldwide,All categories,Web Search,71,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-05-01,Dior,Dior,Worldwide,All categories,Web Search,70,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-06-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-07-01,Dior,Dior,Worldwide,All categories,Web Search,66,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-08-01,Dior,Dior,Worldwide,All categories,Web Search,69,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-09-01,Dior,Dior,Worldwide,All categories,Web Search,68,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-10-01,Dior,Dior,Worldwide,All categories,Web Search,71,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-11-01,Dior,Dior,Worldwide,All categories,Web Search,86,dior.csv,2026-12-14T13:22:54.627143+00:00
+2024-12-01,Dior,Dior,Worldwide,All categories,Web Search,100,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-01-01,Dior,Dior,Worldwide,All categories,Web Search,69,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-02-01,Dior,Dior,Worldwide,All categories,Web Search,71,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-03-01,Dior,Dior,Worldwide,All categories,Web Search,68,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-04-01,Dior,Dior,Worldwide,All categories,Web Search,63,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-05-01,Dior,Dior,Worldwide,All categories,Web Search,67,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-06-01,Dior,Dior,Worldwide,All categories,Web Search,63,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-07-01,Dior,Dior,Worldwide,All categories,Web Search,65,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-08-01,Dior,Dior,Worldwide,All categories,Web Search,68,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-09-01,Dior,Dior,Worldwide,All categories,Web Search,67,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-10-01,Dior,Dior,Worldwide,All categories,Web Search,70,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-11-01,Dior,Dior,Worldwide,All categories,Web Search,82,dior.csv,2026-12-14T13:22:54.627143+00:00
+2025-12-01,Dior,Dior,Worldwide,All categories,Web Search,92,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-01-01,Dior,Dior,Worldwide,All categories,Web Search,70,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-02-01,Dior,Dior,Worldwide,All categories,Web Search,69,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-03-01,Dior,Dior,Worldwide,All categories,Web Search,69,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-04-01,Dior,Dior,Worldwide,All categories,Web Search,82,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-05-01,Dior,Dior,Worldwide,All categories,Web Search,84,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-06-01,Dior,Dior,Worldwide,All categories,Web Search,73,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-07-01,Dior,Dior,Worldwide,All categories,Web Search,65,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-08-01,Dior,Dior,Worldwide,All categories,Web Search,72,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-09-01,Dior,Dior,Worldwide,All categories,Web Search,74,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-10-01,Dior,Dior,Worldwide,All categories,Web Search,71,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-11-01,Dior,Dior,Worldwide,All categories,Web Search,79,dior.csv,2026-12-14T13:22:54.627143+00:00
+2026-12-01,Dior,Dior,Worldwide,All categories,Web Search,87,dior.csv,2026-12-14T13:22:54.627143+00:00
+2015-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,21,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,21,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,20,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,20,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,20,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,20,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,21,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,20,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,21,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,21,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,22,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,28,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,22,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,21,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,20,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,20,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,28,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,26,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,24,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,27,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,27,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,31,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2016-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,37,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,29,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,33,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,37,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,41,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,42,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,45,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,52,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,61,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,69,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2017-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,85,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,62,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,60,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,61,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,58,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,62,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,59,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,59,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,57,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,56,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,54,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,57,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2018-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,67,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,57,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,61,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,52,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,51,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,51,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,51,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,50,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,48,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,48,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,50,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,52,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2019-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,64,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,52,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,46,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,38,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,38,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,43,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,46,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,49,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,45,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,47,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,45,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,54,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2020-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,58,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,48,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,42,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,45,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,45,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,43,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,43,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,42,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,43,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,42,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,44,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,83,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2021-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,86,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,57,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,60,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,52,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,48,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,48,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,46,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,50,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,44,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,39,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,39,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,40,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2022-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,47,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,39,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,38,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,34,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,36,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,36,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,36,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,33,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,34,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,34,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,36,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2023-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,41,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,34,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,33,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,34,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,31,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,31,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,31,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,34,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2024-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,40,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,29,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,29,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,33,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2025-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,38,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-01-01,Gucci,Gucci,Worldwide,All categories,Web Search,28,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-02-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-03-01,Gucci,Gucci,Worldwide,All categories,Web Search,47,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-04-01,Gucci,Gucci,Worldwide,All categories,Web Search,100,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-05-01,Gucci,Gucci,Worldwide,All categories,Web Search,92,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-06-01,Gucci,Gucci,Worldwide,All categories,Web Search,37,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-07-01,Gucci,Gucci,Worldwide,All categories,Web Search,32,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-08-01,Gucci,Gucci,Worldwide,All categories,Web Search,34,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-09-01,Gucci,Gucci,Worldwide,All categories,Web Search,33,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-10-01,Gucci,Gucci,Worldwide,All categories,Web Search,25,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-11-01,Gucci,Gucci,Worldwide,All categories,Web Search,28,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2026-12-01,Gucci,Gucci,Worldwide,All categories,Web Search,30,gucci.csv,2026-12-14T13:22:54.627143+00:00
+2015-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,37,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,42,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,37,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,34,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,33,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,33,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,34,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,35,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,32,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,33,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2015-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,34,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,33,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,37,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,35,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,37,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2016-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,45,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,35,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,38,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,37,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,38,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,43,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,40,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,48,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2017-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,54,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,43,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,43,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,40,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,38,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,42,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,43,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,45,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,47,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2018-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,53,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,43,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,49,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,44,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,43,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,44,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,44,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,45,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,48,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,53,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2019-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,62,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,52,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,45,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,36,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,33,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,49,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,49,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,48,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,47,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,50,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2020-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,61,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,44,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,41,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,43,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,46,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,49,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,54,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,50,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,54,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,62,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2021-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,74,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,64,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,58,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,53,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,54,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,56,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,53,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,55,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,57,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,54,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,55,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,65,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2022-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,73,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,54,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,54,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,51,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,51,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,51,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,53,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,53,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,56,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,57,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,53,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,66,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2023-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,77,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,61,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,62,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,58,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,58,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,63,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,64,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,60,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,61,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,63,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,59,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,68,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2024-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,79,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,57,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,58,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,58,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,58,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,55,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,62,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,59,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,69,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,67,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,64,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,69,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2025-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,80,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-01-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,62,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-02-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,63,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-03-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,72,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-04-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,100,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-05-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,87,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-06-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,73,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-07-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,62,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-08-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,72,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-09-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,79,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-10-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,58,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-11-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,65,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
+2026-12-01,Saint Laurent,Saint Laurent,Worldwide,All categories,Web Search,67,saint_laurent.csv,2026-12-14T13:22:54.627143+00:00
