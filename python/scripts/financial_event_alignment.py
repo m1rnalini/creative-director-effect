@@ -74,7 +74,10 @@ for _, event in events.iterrows():
         "available_financial_years": ", ".join(map(str, available)),
         "available_pre_event_years": ", ".join(map(str, prior_years)),
         "available_full_post_event_years": ", ".join(map(str, post_years)),
-        "has_full_post_event_data": bool(post_years),
+       "has_any_later_financial_data": bool(post_years),
+"has_target_post_event_year_data": (
+    full_post_year in available
+),
         "research_note": (
             "Annual results are descriptive and cannot isolate "
             "the creative director's contribution."
