@@ -134,7 +134,7 @@ for _, event in events.iterrows():
         "first_available_year_at_or_after_event": (
             min(at_or_after) if at_or_after else None
         ),
-        "financial_data_available": bool(available_years),
+        "financial_data_available": bool(at_or_after),
         "interpretation_note": (
             "Annual reporting periods may overlap pre- and post-appointment months. "
             "This is descriptive alignment, not a causal estimate."
