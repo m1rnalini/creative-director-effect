@@ -123,42 +123,51 @@ for _, event in events.iterrows():
 # Placebos are 12-month windows, as in the original.
 # --------------------------------------------------
 
+# --------------------------------------------------
+# RUN WINDOW-MATCHED PLACEBO MODELS
+# Each actual window gets placebo windows of the same length.
+# --------------------------------------------------
+
 placebo_rows = []
 
 for _, event in events[
     events["event_type"] == "appointment"
 ].iterrows():
 
-    for offset in PLACEBO_OFFSETS:
-        fake_month = event["event_month"] - offset
+    for window in WINDOWS:
 
-        for lag in HAC_LAGS:
-            result = run_model(
-                event["brand"],
-                fake_month,
-                12,
-                lag
-            )
+        # Placebo dates are sufficiently before the real event.
+        placebo_offsets = [window + 6, window + 12]
 
-            row = {
-                "event_id": event["event_id"],
-                "brand": event["brand"],
-                "placebo_month": str(fake_month),
-                "months_before_actual": offset,
-                "hac_lag": lag,
-                "status": (
-                    "Complete"
-                    if result is not None
-                    else "Insufficient observations"
+        for offset in placebo_offsets:
+            fake_month = event["event_month"] - offset
+
+            for lag in HAC_LAGS:
+                result = run_model(
+                    event["brand"],
+                    fake_month,
+                    window,
+                    lag
                 )
-            }
 
-            if result is not None:
-                row.update(result)
+                row = {
+                    "event_id": event["event_id"],
+                    "brand": event["brand"],
+                    "window": window,
+                    "placebo_month": str(fake_month),
+                    "months_before_actual": offset,
+                    "hac_lag": lag,
+                    "status": (
+                        "Complete"
+                        if result is not None
+                        else "Insufficient observations"
+                    )
+                }
 
-            placebo_rows.append(row)
+                if result is not None:
+                    row.update(result)
 
-
+                placebo_rows.append(row)
 actual = pd.DataFrame(actual_rows)
 placebos = pd.DataFrame(placebo_rows)
 
@@ -275,13 +284,16 @@ for (event_id, brand, designer, event_type, window), group in actual.groupby(
         if not sensitivity.empty else False
     )
 
-    # Only compare placebo tests for the same event.
-    # Placebo models use 12-month windows.
+  
+    # Compare placebo tests for the same event AND the same window.
     placebo_group = placebos[
         (placebos["event_id"] == event_id)
+        & (placebos["window"] == window)
         & (placebos["hac_lag"] == PRIMARY_LAG)
         & (placebos["status"] == "Complete")
     ]
+
+
 
     placebo_trend_flag = (
         (placebo_group["trend_p_BH"] < 0.05).any()
